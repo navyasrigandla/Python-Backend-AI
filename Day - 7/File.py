@@ -16,4 +16,4 @@ with open("Notes.txt","r") as file:
     lines=file.readlines()
 
 for number,line in enumerate(lines,start=1):
-    print(number,line.strip())
+    print(number,line.strip()) 
